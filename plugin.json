@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "artemis-agrotera",
+  "displayName": "Artemis Agrotera · 阿格罗特拉",
+  "version": "1.0.0",
+  "description": "Classical dark UI theme inspired by Artemis Agrotera (ΑΓΡΟΤΕΡΑ): Sardis night-sea slate palette, Ephesus warm gold accents, full Home artwork wallpaper, and homologous Callisto/Orion astrolabe SVG chat watermark. 阿尔忒弥斯《阿格罗特拉》月海银币深色主题。",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Kico",
+    "url": "https://github.com/Kico-Tachagemofet"
+  },
+  "repository": "https://github.com/Kico-Tachagemofet/artemis-agrotera",
+  "homepage": "https://github.com/Kico-Tachagemofet/artemis-agrotera#readme",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "theme",
+    "dark-theme",
+    "wallpaper",
+    "artemis",
+    "astrolabe",
+    "classical",
+    "greek"
+  ],
+  "suggestedPrompts": [
+    "Show me how to switch between the two Artemis Agrotera theme presets",
+    "Tune the chat astrolabe SVG wallpaper opacity in Artemis Agrotera",
+    "Preview a syntax highlighting sample in Python, TypeScript, and Rust"
+  ]
+}

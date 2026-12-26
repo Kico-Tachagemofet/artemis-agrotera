@@ -1,0 +1,57 @@
+{
+  "id": "artemis-agrotera",
+  "label": "Artemis · 阿格罗特拉",
+  "mode": "dark",
+  "seeds": {
+    "background": "#13181f",
+    "foreground": "#e4e8eb",
+    "primary": "#de9a3e",
+    "primaryForeground": "#10141a",
+    "codeForeground": "#c5d7e3",
+    "sidebar": "#0d1117",
+    "card": "#19212a",
+    "homeGlow": "#9ec2d624",
+    "border": "#ced6d81f",
+    "cardBorder": "#ced6d82b",
+    "link": "#9ac0d6",
+    "success": "#7fb89b",
+    "warning": "#e0a24a",
+    "error": "#e07d7b",
+    "sidebarStrong": "#090c10",
+    "cardStrong": "#1e2732",
+    "borderStrong": "#ced6d83d",
+    "cardBorderStrong": "#ced6d84d"
+  },
+  "syntax": {
+    "comment": "#708494",
+    "punctuation": "#95a8b5",
+    "property": "#d7e0e6",
+    "deleted": "#e07d7b",
+    "inserted": "#7fb89b",
+    "tag": "#8eb8d1",
+    "constant": "#e3b778",
+    "number": "#e3b778",
+    "string": "#9cc2b0",
+    "attrName": "#b8cddb",
+    "builtin": "#cad9e3",
+    "operator": "#a3b8c7",
+    "variable": "#e4e8eb",
+    "attrValue": "#a6c9b8",
+    "keyword": "#de9a3e",
+    "function": "#bfd6e6",
+    "className": "#96bed6",
+    "regex": "#d9a96c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/agrotera-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/agrotera-astrolabe-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}
